@@ -1,3 +1,5 @@
+![Savio Chacko Xavier — AI engineer, security builder](https://raw.githubusercontent.com/saviochackoxavier-tech/savio-portfolio/main/public/images/profile-banner.jpg)
+
 ### Savio Chacko Xavier
 
 AI engineer and security-minded builder in Kochi, India. BCA, 2026. MCA in
@@ -10,7 +12,9 @@ cybersecurity at IGNOU, in progress.
 
 I build AI systems that hold up outside a demo: retrieval agents, threat
 tooling, and the security work that keeps them honest. Every build is public
-and dated, oldest to newest, on the portfolio.
+and dated, oldest to newest, on the portfolio. The portfolio also has a search
+box (`/`): ask it what I have shipped and with what, and it answers from the
+site's own content.
 
 | | |
 | --- | --- |
